@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/haedong-ai-consulting/static/css/main.1081b4a9.css",
+    "main.js": "/haedong-ai-consulting/static/js/main.61b191fd.js",
+    "static/js/453.96ec99dc.chunk.js": "/haedong-ai-consulting/static/js/453.96ec99dc.chunk.js",
+    "index.html": "/haedong-ai-consulting/index.html",
+    "main.1081b4a9.css.map": "/haedong-ai-consulting/static/css/main.1081b4a9.css.map",
+    "main.61b191fd.js.map": "/haedong-ai-consulting/static/js/main.61b191fd.js.map",
+    "453.96ec99dc.chunk.js.map": "/haedong-ai-consulting/static/js/453.96ec99dc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1081b4a9.css",
+    "static/js/main.61b191fd.js"
+  ]
+}
